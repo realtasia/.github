@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/realtasia-orange-card.png" alt="realTasia" width="360">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/realtasia/.github/main/profile/assets/realtasia-lockup-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/realtasia/.github/main/profile/assets/realtasia-lockup-light.png">
+  <img src="https://raw.githubusercontent.com/realtasia/.github/main/profile/assets/realtasia-lockup-light.png" alt="realTasia — orbit and handshake emblem and wordmark" width="460">
+</picture>
 
 # Every place has a home online.
 
@@ -8,8 +12,6 @@
 
 </div>
 
-realTasia is a place-centred property and community network conceived in 2010. A place has an identity beyond the listings associated with it. People can discover a neighbourhood, follow professionals and build relationships that outlast a property transaction.
+realTasia is a place-centred property and community network conceived in 2010. A place has a life beyond the properties advertised there. People can discover neighbourhoods, follow professionals and build relationships that last beyond a property transaction.
 
-The original product brought together property publications, professional profiles, local communities and real-time social interaction. We are revisiting that vision for a new generation of the platform.
-
-Our engineering repositories remain private.
+We are bringing that vision back to life, with the original product as our foundation. Our engineering repositories and product research remain private.
